@@ -1,6 +1,7 @@
 # 🎓 Eventra - Smart College Event Management System
 ### Dnyansagar Institute of Management & Research (DIMR College)
 **A 2-Person Team Capstone Project (MCA)**
+
 CHECK THIS LIVE PROJECT :- https://eventra-edu.vercel.app
 ---
 
